@@ -1,0 +1,11 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Payment extends Model
+{
+    protected $fillable = ['amount', 'card_number', 'status'];
+    protected $casts = ['amount' => 'decimal:2'];
+}
